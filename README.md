@@ -20,7 +20,7 @@ No HAL libraries used.
 ## Tools
 - STM32CubeIDE
 - Docklight
-- Arduino IDE (ESP8266 side)
+- Arduino IDE (ESP32 side)
 
 - ## Challenges faced
 - By default on the STM32L152RE Nucleo board, the PA2/PA3 
